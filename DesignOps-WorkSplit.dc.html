@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Work split</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.w{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#12151c;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.w *,.w *::before,.w *::after{box-sizing:border-box}
+.w h1,.w h2,.w h3,.w p,.w ul,.w ol{margin:0}
+.w ul,.w ol{padding:0;list-style:none}
+.w a{color:#2443c9}
+.w a:hover{color:#182f96}
+.w a.tab{color:#4a5261;text-decoration:none}
+.w a.tab:hover,.w a.tab[aria-current="page"]{color:#12151c}
+.w a.btn,.w a.btn:hover{color:#12151c;text-decoration:none}
+.w a.node,.w a.node:hover{color:#12151c;text-decoration:none}
+.w a.node:hover{border-color:#7d8594 !important}
+.w button{font-family:inherit;cursor:pointer}
+.w a:focus-visible,.w button:focus-visible{outline:2px solid #2443c9;outline-offset:2px}
+.w .pri:hover{background-color:#2c3340 !important}
+.w .sec:hover{background-color:#f4f5f7 !important}
+.w .c1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.w .c2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.w .c3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.w .c4{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</helmet>
+<div class="w" style="background:#f4f5f7;padding:32px clamp(16px,4.445vw,64px) 64px">
+<div style="display:flex;flex-direction:column;gap:40px;max-width:1312px;margin:0 auto">
+<header style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:600">Design ops workspace</span>
+<span aria-hidden="true" style="width:1px;height:16px;background:#c9ced6"></span>
+<span style="font-size:14px;line-height:20px;color:#4a5261">AI Mode · Deal hunter</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Sample data</span><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Integrations simulated</span></div>
+</div>
+<nav aria-label="Workspace pages" style="display:flex;flex-wrap:wrap;gap:0 28px;border-bottom:1px solid #dfe2e8">
+<a class="tab" href="DesignOps-Main.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Pipeline</a>
+<a class="tab" href="DesignOps-WorkSplit.dc.html" aria-current="page" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid #12151c;font-size:14px;line-height:20px;font-weight:600">Work split</a>
+<a class="tab" href="DesignOps-FlowMap.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Flow map</a>
+<a class="tab" href="DesignOps-Prototype.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Prototype</a>
+<a class="tab" href="DesignOps-Components.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Components</a>
+<a class="tab" href="DesignOps-Decisions.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Decisions</a>
+<a class="tab" href="DesignOps-Principles.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Principles and docs</a>
+<a class="tab" href="DesignOps-Contribution.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Contribution</a>
+</nav>
+</header>
+<main style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:760px">
+<h1 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-0.01em">Work split</h1>
+<p style="font-size:16px;line-height:24px;color:#4a5261">Agents take the work a rule can check. People keep the work that needs judgment.</p>
+</div>
+
+</div>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:760px">
+<h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">The low-value test</h2>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Low-value work has a known right answer. The value is in getting it done, not in deciding what it should be.</p>
+</div>
+<ol style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(296px,100%),1fr));gap:16px">
+<li style="display:flex;flex-direction:column;gap:12px;height:164px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">1</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Can a rule check the result?</h3>
+<p class="c2" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">A standard, a token or a spec already says what right looks like.</p>
+</li>
+<li style="display:flex;flex-direction:column;gap:12px;height:164px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">2</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Is it cheap to undo?</h3>
+<p class="c2" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">A wrong result costs minutes. It does not cost trust or money.</p>
+</li>
+<li style="display:flex;flex-direction:column;gap:12px;height:164px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">3</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Is everything it needs written down?</h3>
+<p class="c2" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">No unwritten context, taste or politics is required.</p>
+</li>
+</ol>
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(296px,100%),1fr));gap:16px">
+<li style="display:flex;align-items:center;gap:12px;min-height:64px;padding:16px 20px;border:1px solid #2443c9;border-radius:12px;background:#ffffff;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span><span><span style="font-weight:600">Yes to all three.</span> An agent does it and a second agent checks it.</span></li>
+<li style="display:flex;align-items:center;gap:12px;min-height:64px;padding:16px 20px;border:1px solid #12151c;border-radius:12px;background:#ffffff;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span><span><span style="font-weight:600">No to any one.</span> A person decides. Agents prepare the options.</span></li>
+</ul>
+</section>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:16px;align-items:start">
+<section style="display:flex;flex-direction:column;gap:16px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:8px">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span>
+<h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Agents do the low-value work</h2>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Repeatable, checkable and cheap to redo.</p>
+</div>
+<ul style="display:flex;flex-direction:column">
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Platform and breakpoint variants of an approved comp</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 3</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Standards checks: contrast, target size, focus order, labels, token use</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Always on</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Flow annotations and spec sheets</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Steps 3, 9</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>First drafts of the brief, RASCI and roadmap</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Steps 2, 4</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Decision records from comments and meeting notes</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 5</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Demo deck, microsite and weekly update</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Steps 6, 14</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Before and after views when the design system changes</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 7</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Component requests, version numbers and changelogs</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 8</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Pull requests with standards and build instructions</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 9</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Fast lane merges for token, copy and style changes</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 9</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Build QA comparison against the approved comp</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 10</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Research collection and draft insights</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 11</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>KPI reporting against the target</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 13</span>
+</li>
+</ul>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:8px">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span>
+<h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">People do the high-value work</h2>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Judgment, taste, tradeoffs and accountability.</p>
+</div>
+<ul style="display:flex;flex-direction:column">
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Choose the problem, the KPI and the target</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 1</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Interpret regulation and edge cases</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 2</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Set the north star and judge taste</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 3</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Pick, tailor or set aside generated comps</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 3</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Weigh tradeoffs and align stakeholders</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Steps 4, 5</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Decide when a new component earns its place</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 8</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Review code for safety, within a time limit</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 9</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Override a stalled code review</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 9</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Accept or send back build differences</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 10</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Judge what an insight means</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 11</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Decide to iterate, scale or stop</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Step 13</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Coach junior designers on their reasoning</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">Decision log</span>
+</li>
+<li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span>Own the result of every approval</span><span style="flex:none;font-size:13px;line-height:20px;color:#4a5261">All steps</span>
+</li>
+</ul>
+</section>
+</div>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:760px">
+<h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">How the agents are organized</h2>
+<p style="font-size:14px;line-height:20px;color:#4a5261">One orchestrator for each initiative. The agent that makes the work never checks it.</p>
+</div>
+<ol style="display:flex;flex-wrap:wrap;gap:12px">
+<li style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1 1 200px;min-width:0;min-height:196px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Intent</h3>
+<p style="font-size:14px;line-height:20px;color:#4a5261">A designer enters the task, the flow and the end-to-end experience.</p>
+</li>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="flex:none;align-self:center;color:#7d8594"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<li style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1 1 200px;min-width:0;min-height:196px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Orchestrator</h3>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Splits the work, routes it to the right agent and tracks each pipeline step.</p>
+</li>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="flex:none;align-self:center;color:#7d8594"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<li style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1 1 200px;min-width:0;min-height:196px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Makers</h3>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Comps, docs and specs, handoff, research, reporting. One job each.</p>
+</li>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="flex:none;align-self:center;color:#7d8594"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<li style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1 1 200px;min-width:0;min-height:196px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Checker</h3>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Runs accessibility, regulatory and design system checks on all maker output.</p>
+</li>
+<svg aria-hidden="true" width="16" height="16" viewBox="0 0 16 16" style="flex:none;align-self:center;color:#7d8594"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>
+<li style="display:flex;flex-direction:column;align-items:flex-start;gap:8px;flex:1 1 200px;min-width:0;min-height:196px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span>
+<h3 style="font-size:16px;line-height:24px;font-weight:600">Approvals</h3>
+<p style="font-size:14px;line-height:20px;color:#4a5261">People see flagged exceptions and the five approvals below. Nothing else needs them.</p>
+</li>
+</ol>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:760px">
+<h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Approvals that stay with people</h2>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Everything else is reviewed by exception: a person looks only when a check flags it.</p>
+</div>
+<ul style="display:flex;flex-direction:column">
+<li style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;min-height:44px;padding:12px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span style="display:inline-flex;align-items:center;gap:8px;flex:1 1 280px;font-weight:600"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg><span>Problem, KPI and scope</span></span>
+<span style="flex:1 1 200px;color:#a8470b;font-weight:500">Design lead and Product</span>
+<span style="flex:2 1 320px;color:#4a5261">It sets what good means for every step after it.</span>
+</li>
+<li style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;min-height:44px;padding:12px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span style="display:inline-flex;align-items:center;gap:8px;flex:1 1 280px;font-weight:600"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg><span>Comp choice and tailoring</span></span>
+<span style="flex:1 1 200px;color:#a8470b;font-weight:500">Designer</span>
+<span style="flex:2 1 320px;color:#4a5261">Taste and tradeoffs. The designer can set every option aside.</span>
+</li>
+<li style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;min-height:44px;padding:12px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span style="display:inline-flex;align-items:center;gap:8px;flex:1 1 280px;font-weight:600"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg><span>New component in the design system</span></span>
+<span style="flex:1 1 200px;color:#a8470b;font-weight:500">Design system owner</span>
+<span style="flex:2 1 320px;color:#4a5261">Every team inherits it.</span>
+</li>
+<li style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;min-height:44px;padding:12px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span style="display:inline-flex;align-items:center;gap:8px;flex:1 1 280px;font-weight:600"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg><span>Code merge</span></span>
+<span style="flex:1 1 200px;color:#a8470b;font-weight:500">Engineer, or Design lead override</span>
+<span style="flex:2 1 320px;color:#4a5261">Engineers review code safety, not design. After the time limit, the Design lead can override if every check passes.</span>
+</li>
+<li style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 24px;min-height:44px;padding:12px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px">
+<span style="display:inline-flex;align-items:center;gap:8px;flex:1 1 280px;font-weight:600"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg><span>Insights and regulated flows</span></span>
+<span style="flex:1 1 200px;color:#a8470b;font-weight:500">Researcher and Legal reviewer</span>
+<span style="flex:2 1 320px;color:#4a5261">Evidence and law need an accountable person.</span>
+</li>
+</ul>
+</section>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2126}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

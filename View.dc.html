@@ -63,6 +63,9 @@
         <dc-import name="Copy-Review" hint-size="100%,1000px"></dc-import>
       </div>
     </sc-if>
+    <sc-if value="{{ isDesignOps }}" hint-placeholder-val="{{ false }}">
+      <iframe src="DesignOps-Main.dc.html" title="Design ops workspace (Capstone project)" style="display:block;width:100%;height:100%;border:0;background:#fff"></iframe>
+    </sc-if>
     <sc-if value="{{ isPipeline }}" hint-placeholder-val="{{ false }}">
       <div style="min-height:100%">
         <dc-import name="Pipeline-Org-Chart" hint-size="100%,1000px"></dc-import>
@@ -83,7 +86,7 @@
   </div>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"slot":{"editor":"enum","default":"playbook","options":["playbook","collab-map","size-journeys","agentic-policy-map","agentic-framework","copy-review","pipeline-org-chart","hd-phase-1","hd-phase-2","hd-phase-3"]},"back":{"editor":null}}'>
+<script type="text/x-dc" data-dc-script data-props='{"slot":{"editor":"enum","default":"playbook","options":["design-ops","playbook","collab-map","size-journeys","agentic-policy-map","agentic-framework","copy-review","pipeline-org-chart","hd-phase-1","hd-phase-2","hd-phase-3"]},"back":{"editor":null}}'>
 class Component extends DCLogic {
   state = { entry: null, areaW: 1280, areaH: 800 };
   areaRef = React.createRef();
@@ -105,7 +108,7 @@ class Component extends DCLogic {
     const slot = this.pick().slot;
     const back = this.pick().back;
     const e = this.state.entry;
-    const titles = { "playbook": "UX Playbook", "collab-map": "Interactive Collaboration Map", "size-journeys": "Interactive User Journey Mapping", "agentic-policy-map": "Agentic Search Policy Map", "agentic-framework": "Agentic Search Framework", "copy-review": "Copy Review Template", "pipeline-org-chart": "Pipeline Org Chart", "hd-phase-1": "Purchase Approvals · Phase 1 · Account owner sets up a workflow", "hd-phase-2": "Purchase Approvals · Phase 2 · Requester submits an order request", "hd-phase-3": "Purchase Approvals · Phase 3 · Approver reviews an order request" };
+    const titles = { "playbook": "UX Playbook", "collab-map": "Interactive Collaboration Map", "size-journeys": "Interactive User Journey Mapping", "agentic-policy-map": "Agentic Search Policy Map", "agentic-framework": "Agentic Search Framework", "copy-review": "Copy Review Template", "pipeline-org-chart": "Pipeline Org Chart", "design-ops": "Design ops workspace (Capstone project)", "hd-phase-1": "Purchase Approvals · Phase 1 · Account owner sets up a workflow", "hd-phase-2": "Purchase Approvals · Phase 2 · Requester submits an order request", "hd-phase-3": "Purchase Approvals · Phase 3 · Approver reviews an order request" };
     const inline = Object.prototype.hasOwnProperty.call(titles, slot);
     const src = !inline && e && e.source ? (e.source.mode === "url" ? e.source.url + (e.source.params || "") : e.source.file) : undefined;
     const areaW = this.state.areaW || 1280;
@@ -119,7 +122,7 @@ class Component extends DCLogic {
       title: titles[slot] || (e && e.title) || "",
       isPlaybook: slot === "playbook", isCollab: slot === "collab-map", isJourneys: slot === "size-journeys",
       isPolicy: slot === "agentic-policy-map", isFramework: slot === "agentic-framework",
-      isCopyReview: slot === "copy-review", isPipeline: slot === "pipeline-org-chart",
+      isCopyReview: slot === "copy-review", isPipeline: slot === "pipeline-org-chart", isDesignOps: slot === "design-ops",
       isHd1: slot === "hd-phase-1", isHd2: slot === "hd-phase-2", isHd3: slot === "hd-phase-3",
       hdZoom: hdZoom.toFixed(4), hdH: Math.round(Math.max(600, areaH) / hdZoom) + "px",
       isFrame: !inline && !!src, src,

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>New components</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.w{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#12151c;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.w *,.w *::before,.w *::after{box-sizing:border-box}
+.w h1,.w h2,.w h3,.w p,.w ul,.w ol{margin:0}
+.w ul,.w ol{padding:0;list-style:none}
+.w a{color:#2443c9}
+.w a:hover{color:#182f96}
+.w a.tab{color:#4a5261;text-decoration:none}
+.w a.tab:hover,.w a.tab[aria-current="page"]{color:#12151c}
+.w a.btn,.w a.btn:hover{color:#12151c;text-decoration:none}
+.w a.node,.w a.node:hover{color:#12151c;text-decoration:none}
+.w a.node:hover{border-color:#7d8594 !important}
+.w button{font-family:inherit;cursor:pointer}
+.w a:focus-visible,.w button:focus-visible{outline:2px solid #2443c9;outline-offset:2px}
+.w .pri:hover{background-color:#2c3340 !important}
+.w .sec:hover{background-color:#f4f5f7 !important}
+.w .c1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.w .c2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.w .c3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.w .c4{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</helmet>
+<div class="w" style="background:#f4f5f7;padding:32px clamp(16px,4.445vw,64px) 64px">
+<div style="display:flex;flex-direction:column;gap:40px;max-width:1312px;margin:0 auto">
+<header style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:600">Design ops workspace</span>
+<span aria-hidden="true" style="width:1px;height:16px;background:#c9ced6"></span>
+<span style="font-size:14px;line-height:20px;color:#4a5261">AI Mode · Deal hunter</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Sample data</span><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Integrations simulated</span></div>
+</div>
+<nav aria-label="Workspace pages" style="display:flex;flex-wrap:wrap;gap:0 28px;border-bottom:1px solid #dfe2e8">
+<a class="tab" href="DesignOps-Main.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Pipeline</a>
+<a class="tab" href="DesignOps-WorkSplit.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Work split</a>
+<a class="tab" href="DesignOps-FlowMap.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Flow map</a>
+<a class="tab" href="DesignOps-Prototype.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Prototype</a>
+<a class="tab" href="DesignOps-Components.dc.html" aria-current="page" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid #12151c;font-size:14px;line-height:20px;font-weight:600">Components</a>
+<a class="tab" href="DesignOps-Decisions.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Decisions</a>
+<a class="tab" href="DesignOps-Principles.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Principles and docs</a>
+<a class="tab" href="DesignOps-Contribution.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Contribution</a>
+</nav>
+</header>
+<main style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:760px">
+<h1 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-0.01em">New components</h1>
+<p style="font-size:16px;line-height:24px;color:#4a5261">Created for Deal hunter. Each one needs design system approval, passing checks and a build QA match to count as live. Engineer review has a time limit and an override.</p>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn sec" href="https://claude.ai/artifact/MJFCgCxFMY5jrro8dGcAou" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:1px solid #7d8594;background:#ffffff;color:#12151c">Design system repo<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M4.5 2H10v5.5M10 2 2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a><a class="btn sec" href="https://claude.ai/artifact/TopiNMdo5ZhXuQMCwBHsqf" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:1px solid #7d8594;background:#ffffff;color:#12151c">Specs for approval<svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M4.5 2H10v5.5M10 2 2.5 9.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"></path></svg></a></div>
+</div>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 24px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">{{sumLine}}</h2><button type="button" class="sec" onClick="{{reset}}" style="display:inline-flex;align-items:center;height:44px;padding:0 16px;border:1px solid #7d8594;border-radius:8px;background:#ffffff;color:#12151c;font-size:14px;line-height:20px;font-weight:600">Reset sample</button></div>
+<p style="font-size:14px;line-height:20px;color:#4a5261">Sample list taken from the Deal hunter screens. Confirm which ones are new to Evo: [confirm]. Buttons are simulated and nothing leaves this page.</p>
+<ul style="display:flex;flex-direction:column;gap:12px">
+<sc-for list="{{rows}}" as="c" hint-placeholder-count="6">
+<li style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;min-height:138px;padding:20px 24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-direction:column;gap:4px;flex:2 1 240px;min-width:0"><h3 class="c1" style="font-size:16px;line-height:24px;font-weight:600">{{c.name}}</h3><span class="c1" style="font-size:13px;line-height:20px;color:#4a5261">{{c.owner}} · Used on {{c.used}}</span></div>
+<div style="display:flex;flex-direction:column;gap:4px;flex:1 1 112px;min-width:0"><span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:14px;line-height:24px;font-weight:600">{{c.version}}</span><span class="c1" style="font-size:13px;line-height:20px;color:#4a5261">{{c.change}}</span></div>
+<div style="display:flex;flex-direction:column;gap:10px;flex:4 1 380px;min-width:0"><ol aria-label="Path to code" style="display:flex;gap:6px"><li style="display:flex;flex-direction:column;gap:6px;flex:1 1 0;min-width:0"><span aria-hidden="true" style="height:4px;border-radius:2px;background:{{c.b1}}"></span><span class="c1" style="font-size:12px;line-height:16px;font-weight:{{c.w1}};color:{{c.f1}}">Request</span></li><li style="display:flex;flex-direction:column;gap:6px;flex:1 1 0;min-width:0"><span aria-hidden="true" style="height:4px;border-radius:2px;background:{{c.b2}}"></span><span class="c1" style="font-size:12px;line-height:16px;font-weight:{{c.w2}};color:{{c.f2}}">Design system</span></li><li style="display:flex;flex-direction:column;gap:6px;flex:1 1 0;min-width:0"><span aria-hidden="true" style="height:4px;border-radius:2px;background:{{c.b3}}"></span><span class="c1" style="font-size:12px;line-height:16px;font-weight:{{c.w3}};color:{{c.f3}}">Pull request</span></li><li style="display:flex;flex-direction:column;gap:6px;flex:1 1 0;min-width:0"><span aria-hidden="true" style="height:4px;border-radius:2px;background:{{c.b4}}"></span><span class="c1" style="font-size:12px;line-height:16px;font-weight:{{c.w4}};color:{{c.f4}}">{{c.l4}}</span></li><li style="display:flex;flex-direction:column;gap:6px;flex:1 1 0;min-width:0"><span aria-hidden="true" style="height:4px;border-radius:2px;background:{{c.b5}}"></span><span class="c1" style="font-size:12px;line-height:16px;font-weight:{{c.w5}};color:{{c.f5}}">Build QA</span></li></ol><span style="display:inline-flex;align-items:center;gap:8px;font-size:13px;line-height:20px;font-weight:500;color:{{c.stColor}}"><sc-if value="{{c.isGate}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if><sc-if value="{{c.isAgent}}" hint-placeholder-val="{{false}}"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span></sc-if><sc-if value="{{c.isLive}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if><span>{{c.status}}</span></span></div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px;flex:1 1 248px;min-width:0"><sc-if value="{{c.hasAct}}" hint-placeholder-val="{{true}}"><button type="button" class="pri" onClick="{{c.act}}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:none;background:#12151c;color:#ffffff;width:100%;max-width:248px;padding:0 12px;font-size:13px">{{c.actLabel}}</button></sc-if><sc-if value="{{c.canOverride}}" hint-placeholder-val="{{false}}"><button type="button" class="sec" onClick="{{c.override}}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:1px solid #7d8594;background:#ffffff;color:#12151c;width:100%;max-width:248px;padding:0 12px;font-size:13px">Override as Design lead</button></sc-if><sc-if value="{{c.isLive}}" hint-placeholder-val="{{false}}"><span style="display:inline-flex;align-items:center;justify-content:center;gap:8px;width:100%;max-width:248px;height:44px;border:1px solid #12151c;border-radius:8px;font-size:14px;line-height:20px;font-weight:600"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg>Live in code</span></sc-if></div>
+</li>
+</sc-for>
+</ul>
+</section>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:16px;align-items:start">
+<section style="display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Every request carries</h2><ul style="display:flex;flex-direction:column;gap:8px"><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Spec with every state and variant</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Tokens used, with no hardcoded values</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Accessibility notes: role, name, keyboard path, contrast</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Version number and changelog entry</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Rollback note: the version to return to</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Build instructions for the engineer</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span>Feature flag, so a merge can be switched off</span></li></ul></section>
+<section style="display:flex;flex-direction:column;gap:12px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Rules</h2><ul style="display:flex;flex-direction:column;gap:8px"><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>No component reaches code without design system approval and passing automated checks.</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>Engineers review code safety, not design. An approved design decision is not theirs to change.</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>Engineer review has a time limit: 2 working days. Sample. Set your own: [limit].</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>After the limit, the Design lead can override. The merge ships behind a feature flag and the reason is logged.</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>An override cannot skip a failing test, security check or accessibility check.</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>Fast lane: token, copy and style changes to existing components merge on their own once every check passes.</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>The previous version stays published until build QA passes, so a rollback is one step.</span></li><li style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span>A refresh that changes an approved component reopens its approval.</span></li></ul><p style="font-size:14px;line-height:20px;color:#4a5261">Code repo: [your repo URL]</p></section>
+</div>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1806}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { stages: [3, 4, 5, 2, 1, 0], ovr: [false, false, false, false, false, false] };
+  }
+  renderVals() {
+    // stage = completed stops on the path: request, design system approval, pull request, engineer merge, build QA
+    const C = [
+      ['Hold button', 'Designer 3', "Here's the deal, Checkout", 'v1.0.0', 'New component', 0],
+      ['Limit check row', 'Designer 1', 'Checkout', 'v1.0.0', 'New component', 2],
+      ['Quick question card', 'Designer 2', 'Two quick things', 'v1.0.0', 'New component', 0],
+      ['Agent step list', 'Designer 2', 'Hunting', 'v1.0.0', 'New component', 0],
+      ['Hunt status card', 'Designer 1', 'Hunt running', 'v0.2.0', 'In review', 0],
+      ['Sold price range', 'Designer 3', "Here's the deal", 'v0.1.0', 'Draft', 0],
+    ];
+    const stages = this.state.stages;
+    const ovr = this.state.ovr;
+    const STATUS = ['Draft. Request not sent yet.', 'Waiting on Design system owner', 'Approved. Pull request not opened yet.', 'Waiting on Engineer. Checks passed. Time limit reached.', 'Build QA running', 'Matches the approved comp'];
+    const ACT = ['Send request to design system', 'Approve as Design system owner', 'Open pull request', 'Approve as Engineer', 'Record build QA match', ''];
+    const rows = C.map((c, i) => {
+      const st = stages[i];
+      const diff = st === 4 && c[5] > 0;
+      const isGate = st === 1 || st === 3 || diff;
+      const r = {
+        name: c[0], owner: c[1], used: c[2], version: c[3], change: c[4],
+        status: (diff ? 'Build QA: ' + c[5] + ' differences flagged. Waiting on Designer.' : STATUS[st]) + (ovr[i] && st >= 4 ? '. Merged by override, behind a feature flag.' : ''),
+        l4: ovr[i] ? 'Override' : 'Engineer', canOverride: st === 3,
+        override: () => this.setState({ stages: stages.map((s, j) => (j === i ? 4 : s)), ovr: ovr.map((o, j) => (j === i ? true : o)) }),
+        actLabel: diff ? 'Accept differences as Designer' : ACT[st],
+        isGate: isGate, isAgent: !isGate && st < 5, isLive: st === 5, hasAct: st < 5,
+        stColor: isGate ? '#a8470b' : '#12151c',
+        act: () => this.setState({ stages: stages.map((s, j) => (j === i ? Math.min(s + 1, 5) : s)) }),
+      };
+      for (let k = 1; k <= 5; k++) {
+        const done = k <= st, now = k === st + 1;
+        const nowC = isGate ? '#a8470b' : '#2443c9';
+        r['b' + k] = done ? '#12151c' : now ? nowC : '#dfe2e8';
+        r['f' + k] = done ? '#12151c' : now ? nowC : '#5f6876';
+        r['w' + k] = done || now ? 600 : 500;
+      }
+      return r;
+    });
+    const approved = stages.filter((s) => s >= 2).length;
+    const live = stages.filter((s) => s === 5).length;
+    return {
+      rows: rows,
+      sumLine: C.length + ' new · ' + approved + ' approved by the design system · ' + live + ' live in code',
+      reset: () => this.setState({ stages: [3, 4, 5, 2, 1, 0], ovr: [false, false, false, false, false, false] }),
+    };
+  }
+}
+</script>
+</body>
+</html>

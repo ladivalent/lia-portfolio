@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pipeline</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.w{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#12151c;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.w *,.w *::before,.w *::after{box-sizing:border-box}
+.w h1,.w h2,.w h3,.w p,.w ul,.w ol{margin:0}
+.w ul,.w ol{padding:0;list-style:none}
+.w a{color:#2443c9}
+.w a:hover{color:#182f96}
+.w a.tab{color:#4a5261;text-decoration:none}
+.w a.tab:hover,.w a.tab[aria-current="page"]{color:#12151c}
+.w a.btn,.w a.btn:hover{color:#12151c;text-decoration:none}
+.w a.node,.w a.node:hover{color:#12151c;text-decoration:none}
+.w a.node:hover{border-color:#7d8594 !important}
+.w button{font-family:inherit;cursor:pointer}
+.w a:focus-visible,.w button:focus-visible{outline:2px solid #2443c9;outline-offset:2px}
+.w .pri:hover{background-color:#2c3340 !important}
+.w .sec:hover{background-color:#f4f5f7 !important}
+.w .c1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.w .c2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.w .c3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.w .c4{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</helmet>
+<div class="w" style="background:#f4f5f7;padding:32px clamp(16px,4.445vw,64px) 64px">
+<div style="display:flex;flex-direction:column;gap:40px;max-width:1312px;margin:0 auto">
+<header style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:600">Design ops workspace</span>
+<span aria-hidden="true" style="width:1px;height:16px;background:#c9ced6"></span>
+<span style="font-size:14px;line-height:20px;color:#4a5261">AI Mode · Deal hunter</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Sample data</span><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Integrations simulated</span></div>
+</div>
+<nav aria-label="Workspace pages" style="display:flex;flex-wrap:wrap;gap:0 28px;border-bottom:1px solid #dfe2e8">
+<a class="tab" href="DesignOps-Main.dc.html" aria-current="page" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid #12151c;font-size:14px;line-height:20px;font-weight:600">Pipeline</a>
+<a class="tab" href="DesignOps-WorkSplit.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Work split</a>
+<a class="tab" href="DesignOps-FlowMap.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Flow map</a>
+<a class="tab" href="DesignOps-Prototype.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Prototype</a>
+<a class="tab" href="DesignOps-Components.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Components</a>
+<a class="tab" href="DesignOps-Decisions.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Decisions</a>
+<a class="tab" href="DesignOps-Principles.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Principles and docs</a>
+<a class="tab" href="DesignOps-Contribution.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Contribution</a>
+</nav>
+</header>
+<main style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:760px">
+<h1 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-0.01em">Pipeline</h1>
+<p style="font-size:16px;line-height:24px;color:#4a5261">14 steps from strategy to outcome. Agents do the repeatable work. People decide at every approval.</p>
+</div>
+<ul aria-label="Legend" style="display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;line-height:20px;color:#4a5261">
+<li style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span><span>does the repeatable work</span></li>
+<li style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span><span>decides</span></li>
+<li style="display:inline-flex;align-items:center;gap:8px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg><span>Approval</span></li>
+<li style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;border:1px solid #12151c;color:#12151c">New</span><span>Added in this revision</span></li>
+</ul>
+</div>
+<section aria-label="Current step" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 24px;padding:20px 24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-direction:column;gap:4px;min-width:0">
+<span style="font-size:12px;line-height:16px;font-weight:600;color:#5f6876">Now</span>
+<span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">{{nowLine}}</span>
+<span style="display:inline-flex;align-items:center;gap:8px;font-size:14px;line-height:20px;font-weight:500;color:{{whoColor}}"><sc-if value="{{nowGate}}" hint-placeholder-val="{{true}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if>{{whoLine}}</span>
+</div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
+<div style="display:flex;flex-wrap:wrap;gap:12px">
+<button type="button" class="pri" onClick="{{act}}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:none;background:#12151c;color:#ffffff">{{actLabel}}</button>
+<sc-if value="{{canOverride}}" hint-placeholder-val="{{true}}"><button type="button" class="sec" onClick="{{override}}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:1px solid #7d8594;background:#ffffff;color:#12151c">Override as Design lead</button></sc-if>
+<button type="button" class="sec" onClick="{{reset}}" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:8px;font-size:14px;line-height:20px;font-weight:600;white-space:nowrap;border:1px solid #7d8594;background:#ffffff;color:#12151c">Reset</button>
+</div>
+<span style="font-size:12px;line-height:16px;color:#5f6876">Simulated. Nothing leaves this page.</span>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Frame</h2><span style="font-size:14px;line-height:20px;color:#4a5261">Steps 1 to 2. Decide what to solve and who owns it.</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:16px">
+<sc-for list="{{frame}}" as="s" hint-placeholder-count="2">
+<article style="display:flex;flex-direction:column;gap:12px;height:352px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff;box-shadow:{{s.ring}}">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<span style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">{{s.n}}</span><sc-if value="{{s.isNew}}" hint-placeholder-val="{{false}}"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;border:1px solid #12151c;color:#12151c">New</span></sc-if></span>
+<span style="display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:{{s.stColor}}"><sc-if value="{{s.showCheck}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if><sc-if value="{{s.showDia}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if>{{s.status}}</span>
+</div>
+<h3 class="c1" style="font-size:16px;line-height:24px;font-weight:600">{{s.title}}</h3>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.agent}}</p></div>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.person}}</p></div>
+<div style="display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #dfe2e8;font-size:13px;line-height:20px;font-weight:500;color:{{s.gateColor}}"><sc-if value="{{s.hasGate}}" hint-placeholder-val="{{true}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if><span class="c1">{{s.gateLine}}</span></div>
+</article>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Design</h2><span style="font-size:14px;line-height:20px;color:#4a5261">Steps 3 to 6. Create the north star and agree on it.</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:16px">
+<sc-for list="{{design}}" as="s" hint-placeholder-count="4">
+<article style="display:flex;flex-direction:column;gap:12px;height:352px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff;box-shadow:{{s.ring}}">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<span style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">{{s.n}}</span><sc-if value="{{s.isNew}}" hint-placeholder-val="{{false}}"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;border:1px solid #12151c;color:#12151c">New</span></sc-if></span>
+<span style="display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:{{s.stColor}}"><sc-if value="{{s.showCheck}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if><sc-if value="{{s.showDia}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if>{{s.status}}</span>
+</div>
+<h3 class="c1" style="font-size:16px;line-height:24px;font-weight:600">{{s.title}}</h3>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.agent}}</p></div>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.person}}</p></div>
+<div style="display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #dfe2e8;font-size:13px;line-height:20px;font-weight:500;color:{{s.gateColor}}"><sc-if value="{{s.hasGate}}" hint-placeholder-val="{{true}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if><span class="c1">{{s.gateLine}}</span></div>
+</article>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Ship</h2><span style="font-size:14px;line-height:20px;color:#4a5261">Steps 7 to 10. Move approved work into code, with a check at each handoff.</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:16px">
+<sc-for list="{{ship}}" as="s" hint-placeholder-count="4">
+<article style="display:flex;flex-direction:column;gap:12px;height:352px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff;box-shadow:{{s.ring}}">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<span style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">{{s.n}}</span><sc-if value="{{s.isNew}}" hint-placeholder-val="{{false}}"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;border:1px solid #12151c;color:#12151c">New</span></sc-if></span>
+<span style="display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:{{s.stColor}}"><sc-if value="{{s.showCheck}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if><sc-if value="{{s.showDia}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if>{{s.status}}</span>
+</div>
+<h3 class="c1" style="font-size:16px;line-height:24px;font-weight:600">{{s.title}}</h3>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.agent}}</p></div>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.person}}</p></div>
+<div style="display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #dfe2e8;font-size:13px;line-height:20px;font-weight:500;color:{{s.gateColor}}"><sc-if value="{{s.hasGate}}" hint-placeholder-val="{{true}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if><span class="c1">{{s.gateLine}}</span></div>
+</article>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Learn</h2><span style="font-size:14px;line-height:20px;color:#4a5261">Steps 11 to 14. Test, measure and feed the next round.</span></div>
+<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:16px">
+<sc-for list="{{learn}}" as="s" hint-placeholder-count="4">
+<article style="display:flex;flex-direction:column;gap:12px;height:352px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff;box-shadow:{{s.ring}}">
+<div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+<span style="display:inline-flex;align-items:center;gap:8px"><span style="display:inline-flex;align-items:center;justify-content:center;flex:none;width:28px;height:28px;border:1px solid #12151c;border-radius:999px;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:13px;line-height:16px;font-weight:600">{{s.n}}</span><sc-if value="{{s.isNew}}" hint-placeholder-val="{{false}}"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;border:1px solid #12151c;color:#12151c">New</span></sc-if></span>
+<span style="display:inline-flex;align-items:center;gap:4px;font-size:12px;line-height:16px;font-weight:600;color:{{s.stColor}}"><sc-if value="{{s.showCheck}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></sc-if><sc-if value="{{s.showDia}}" hint-placeholder-val="{{false}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if>{{s.status}}</span>
+</div>
+<h3 class="c1" style="font-size:16px;line-height:24px;font-weight:600">{{s.title}}</h3>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#edf0fc;color:#2443c9">Agent</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.agent}}</p></div>
+<div style="display:flex;flex-direction:column;align-items:flex-start;gap:4px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;background:#12151c;color:#ffffff">Person</span><p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">{{s.person}}</p></div>
+<div style="display:flex;align-items:center;gap:8px;margin-top:auto;padding-top:12px;border-top:1px solid #dfe2e8;font-size:13px;line-height:20px;font-weight:500;color:{{s.gateColor}}"><sc-if value="{{s.hasGate}}" hint-placeholder-val="{{true}}"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></sc-if><span class="c1">{{s.gateLine}}</span></div>
+</article>
+</sc-for>
+</div>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Always on</h2><span style="font-size:14px;line-height:20px;color:#4a5261">Runs under every step.</span></div>
+<ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:16px">
+<li style="display:flex;flex-direction:column;gap:8px;height:132px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;gap:8px"><h3 style="font-size:16px;line-height:24px;font-weight:600">Standards checks</h3></span>
+<p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">Accessibility, regulatory and design system rules run on every comp.</p>
+</li>
+<li style="display:flex;flex-direction:column;gap:8px;height:132px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;gap:8px"><h3 style="font-size:16px;line-height:24px;font-weight:600">Decision log</h3></span>
+<p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">Every approval is recorded with its options, reason and owner.</p>
+</li>
+<li style="display:flex;flex-direction:column;gap:8px;height:132px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;gap:8px"><h3 style="font-size:16px;line-height:24px;font-weight:600">Contribution log</h3><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;border:1px solid #12151c;color:#12151c">New</span></span>
+<p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">Work is scored by outcome, not by volume.</p>
+</li>
+<li style="display:flex;flex-direction:column;gap:8px;height:132px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<span style="display:inline-flex;align-items:center;gap:8px"><h3 style="font-size:16px;line-height:24px;font-weight:600">Agent observability</h3></span>
+<p class="c3" data-clamp style="font-size:14px;line-height:20px;color:#4a5261">A weekly report on agent output keeps the guardrails tuned.</p>
+</li>
+</ul>
+</section>
+<section style="display:flex;flex-direction:column;gap:16px">
+<h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Added in this revision</h2>
+<ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:8px 16px;padding:20px 24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Regulatory owner</span><span style="color:#4a5261">Step 2</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Refresh approval</span><span style="color:#4a5261">Step 7</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Versioning</span><span style="color:#4a5261">Step 8</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Engineering review</span><span style="color:#4a5261">Step 9</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Engineer time limit and override</span><span style="color:#4a5261">Step 9</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Build QA</span><span style="color:#4a5261">Step 10</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Outcome loop</span><span style="color:#4a5261">Step 13</span></li>
+<li style="display:flex;align-items:baseline;gap:8px;font-size:14px;line-height:20px"><span style="font-weight:600">Points by outcome</span><span style="color:#4a5261">Contribution log</span></li>
+</ul>
+</section>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":2632}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { cur: 9, ovr: false };
+  }
+  renderVals() {
+    // [n, phase, title, agent does, person decides, approval, who approves (short), new in this revision]
+    const S = [
+      [1, 'frame', 'Strategy', 'Pulls research, analytics and support data. Drafts the problem and KPI options.', 'Picks the problem, the KPI and the target.', 'Design lead, Product', 'Design lead', false],
+      [2, 'frame', 'Brief and RASCI', 'Drafts the brief and RASCI. Lists the standards that apply in each market.', 'Approves scope. The legal reviewer confirms the standards list.', 'Design lead, Legal reviewer', 'Design lead', true],
+      [3, 'design', 'North star: generate, choose', 'Generates comps for each platform from the task, flow and journey. Runs standards checks.', 'Picks one, tailors it, or sets all aside and designs by hand.', 'Designer', 'Designer', false],
+      [4, 'design', 'Roadmap', 'Breaks the scope into milestones with estimates.', 'Sets the order and the tradeoffs.', 'Design lead, Product', 'Design lead', false],
+      [5, 'design', 'Decisions', 'Logs each decision with its options, reason and owner.', 'Makes the decision. Stakeholders approve.', 'Named approver', 'the named approver', false],
+      [6, 'design', 'Demo', 'Builds the deck and microsite with prototype video and component differences.', 'Reviews the story before it goes out.', '', '', false],
+      [7, 'ship', 'Refresh', 'Spots design system or app changes. Shows each change before and after.', 'Approves again before any approved comp changes.', 'Designer', 'Designer', true],
+      [8, 'ship', 'Component request', 'Files the request to the design system repo with spec, version, changelog and rollback note.', 'Approves the component and its version.', 'Design system owner', 'Design system owner', true],
+      [9, 'ship', 'Pull request', 'Opens the pull request. Merges low-risk changes itself once every automated check passes.', 'Engineer reviews code safety within the time limit. After it, the Design lead can override.', 'Engineer, with override', 'Engineer', true],
+      [10, 'ship', 'Build QA', 'Compares the shipped build to the approved comp. Flags every difference.', 'Accepts or sends back the flagged differences only.', 'Designer', 'Designer', true],
+      [11, 'learn', 'Research and A/B tests', 'Launches tests, collects feedback and drafts insights.', 'Checks the evidence and approves the insights.', 'Researcher', 'Researcher', false],
+      [12, 'learn', 'Insights to comps', 'Turns approved insights into proposed comp updates.', 'Approves the updates. Then back to step 9.', 'Designer', 'Designer', false],
+      [13, 'learn', 'Outcome report', 'Reports KPI movement against the step 1 target.', 'Decides to iterate, scale or stop. Feeds step 1.', 'Design lead, Product', 'Design lead', true],
+      [14, 'learn', 'Weekly update', 'Refreshes the demo and sends the stakeholder update every week.', 'Steps in only when something is flagged.', '', '', false],
+    ];
+    const cur = this.state.cur;
+    const ovr = this.state.ovr;
+    const over = cur > S.length;
+    const steps = S.map((a) => {
+      const n = a[0], gate = a[5], done = n < cur, now = n === cur, isOvr = done && n === 9 && ovr;
+      return {
+        n: n, ph: a[1], title: a[2], agent: a[3], person: a[4], isNew: a[7], hasGate: !!gate, showCheck: done && !isOvr, showDia: isOvr,
+        gateLine: gate ? 'Approval: ' + gate : 'No approval. Review only.',
+        gateColor: gate ? '#a8470b' : '#5f6876',
+        status: isOvr ? 'Overridden by Design lead' : done ? (gate ? 'Approved' : 'Done') : now ? (gate ? 'Waiting on approval' : 'In progress') : 'Up next',
+        stColor: now || isOvr ? '#a8470b' : done ? '#12151c' : '#5f6876',
+        ring: now ? '0 0 0 2px #12151c' : 'none',
+      };
+    });
+    const c = over ? null : S[cur - 1];
+    const gated = !over && !!c[5];
+    return {
+      frame: steps.filter((s) => s.ph === 'frame'),
+      design: steps.filter((s) => s.ph === 'design'),
+      ship: steps.filter((s) => s.ph === 'ship'),
+      learn: steps.filter((s) => s.ph === 'learn'),
+      nowLine: over ? 'All 14 steps complete' : 'Step ' + cur + ' of 14: ' + c[2],
+      whoLine: over ? 'The outcome report feeds the next strategy.' : cur === 9 ? 'Waiting on Engineer. Time limit reached, so the override is open.' : gated ? 'Waiting on ' + c[6] : 'No approval needed. Review only.',
+      whoColor: gated ? '#a8470b' : '#4a5261',
+      nowGate: gated,
+      actLabel: over ? 'Start the next round' : gated ? 'Approve as ' + c[6] : 'Mark as reviewed',
+      canOverride: cur === 9,
+      override: () => this.setState({ cur: 10, ovr: true }),
+      act: () => this.setState(over ? { cur: 1, ovr: false } : { cur: cur + 1 }),
+      reset: () => this.setState({ cur: 9, ovr: false }),
+    };
+  }
+}
+</script>
+</body>
+</html>

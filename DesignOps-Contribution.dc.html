@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Contribution tracker</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap">
+<style>
+body{margin:0}
+.w{font-family:Inter,system-ui,-apple-system,'Segoe UI',Arial,sans-serif;color:#12151c;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.w *,.w *::before,.w *::after{box-sizing:border-box}
+.w h1,.w h2,.w h3,.w p,.w ul,.w ol{margin:0}
+.w ul,.w ol{padding:0;list-style:none}
+.w a{color:#2443c9}
+.w a:hover{color:#182f96}
+.w a.tab{color:#4a5261;text-decoration:none}
+.w a.tab:hover,.w a.tab[aria-current="page"]{color:#12151c}
+.w a.btn,.w a.btn:hover{color:#12151c;text-decoration:none}
+.w a.node,.w a.node:hover{color:#12151c;text-decoration:none}
+.w a.node:hover{border-color:#7d8594 !important}
+.w button{font-family:inherit;cursor:pointer}
+.w a:focus-visible,.w button:focus-visible{outline:2px solid #2443c9;outline-offset:2px}
+.w .pri:hover{background-color:#2c3340 !important}
+.w .sec:hover{background-color:#f4f5f7 !important}
+.w .c1{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.w .c2{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.w .c3{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.w .c4{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+</style>
+</helmet>
+<div class="w" style="background:#f4f5f7;padding:32px clamp(16px,4.445vw,64px) 64px">
+<div style="display:flex;flex-direction:column;gap:40px;max-width:1312px;margin:0 auto">
+<header style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px">
+<span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:16px;line-height:24px;font-weight:600">Design ops workspace</span>
+<span aria-hidden="true" style="width:1px;height:16px;background:#c9ced6"></span>
+<span style="font-size:14px;line-height:20px;color:#4a5261">AI Mode · Deal hunter</span>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px"><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Sample data</span><span style="display:inline-flex;align-items:center;flex:none;height:20px;padding:0 6px;border-radius:4px;font-size:12px;line-height:16px;font-weight:600;white-space:nowrap;height:24px;padding:0 8px;border:1px solid #c9ced6;background:#ffffff;color:#4a5261">Integrations simulated</span></div>
+</div>
+<nav aria-label="Workspace pages" style="display:flex;flex-wrap:wrap;gap:0 28px;border-bottom:1px solid #dfe2e8">
+<a class="tab" href="DesignOps-Main.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Pipeline</a>
+<a class="tab" href="DesignOps-WorkSplit.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Work split</a>
+<a class="tab" href="DesignOps-FlowMap.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Flow map</a>
+<a class="tab" href="DesignOps-Prototype.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Prototype</a>
+<a class="tab" href="DesignOps-Components.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Components</a>
+<a class="tab" href="DesignOps-Decisions.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Decisions</a>
+<a class="tab" href="DesignOps-Principles.dc.html" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid transparent;font-size:14px;line-height:20px;font-weight:500">Principles and docs</a>
+<a class="tab" href="DesignOps-Contribution.dc.html" aria-current="page" style="display:inline-flex;align-items:center;height:44px;margin-bottom:-1px;border-bottom:2px solid #12151c;font-size:14px;line-height:20px;font-weight:600">Contribution</a>
+</nav>
+</header>
+<main style="display:flex;flex-direction:column;gap:40px">
+<div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px">
+<div style="display:flex;flex-direction:column;gap:8px;max-width:760px">
+<h1 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-0.01em">Contribution tracker</h1>
+<p style="font-size:16px;line-height:24px;color:#4a5261">Scored by outcome, not by volume. Review evidence belongs to each designer. Velocity belongs to the org.</p>
+</div>
+<div role="group" aria-label="View" style="display:flex;flex-wrap:wrap;gap:8px">
+<sc-for list="{{views}}" as="f" hint-placeholder-count="2">
+<button type="button" aria-pressed="{{f.on}}" onClick="{{f.pick}}" style="display:inline-flex;align-items:center;height:44px;padding:0 16px;border:1px solid {{f.line}};border-radius:999px;background:{{f.bg}};color:{{f.fg}};font-size:14px;line-height:20px;font-weight:600">{{f.label}}</button>
+</sc-for>
+</div>
+</div>
+<sc-if value="{{isDesigner}}" hint-placeholder-val="{{true}}">
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:760px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Review evidence by designer</h2><p style="font-size:14px;line-height:20px;color:#4a5261">Visible to the designer and their lead. Every point links back to a logged decision, component or principle.</p></div>
+<ul style="display:flex;flex-direction:column;gap:12px">
+<sc-for list="{{people}}" as="p" hint-placeholder-count="3">
+<li style="display:flex;flex-direction:column;gap:16px;min-height:188px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px">
+<div style="display:flex;flex-direction:column;flex:1 1 160px;min-width:0"><h3 style="font-size:16px;line-height:24px;font-weight:600">{{p.name}}</h3><span style="font-size:13px;line-height:20px;color:#4a5261">{{p.level}}</span></div>
+<ul style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,100%),1fr));gap:12px 24px;flex:6 1 560px;min-width:0">
+<sc-for list="{{p.stats}}" as="s" hint-placeholder-count="4">
+<li style="display:flex;flex-direction:column;min-width:0"><span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">{{s.count}}</span><span class="c1" style="font-size:13px;line-height:20px">{{s.label}}</span><span style="font-size:12px;line-height:16px;color:#4a5261">{{s.pts}}</span></li>
+</sc-for>
+</ul>
+<div style="display:flex;flex-direction:column;align-items:flex-end;flex:1 1 96px"><span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:40px;line-height:48px;font-weight:600;letter-spacing:-0.01em">{{p.total}}</span><span style="font-size:13px;line-height:20px;color:#4a5261">points</span></div>
+</div>
+<div style="display:flex;flex-direction:column;gap:4px;margin-top:auto;padding-top:16px;border-top:1px solid #dfe2e8"><span style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M2 6.5 4.8 9 10 3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path></svg></span><span><span style="font-weight:600">Evidence:</span> {{p.evidence}}</span></span><span style="display:flex;align-items:flex-start;gap:8px;font-size:14px;line-height:20px;color:#a8470b"><span style="display:inline-flex;align-items:center;height:20px"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg></span><span><span style="font-weight:600">Open:</span> {{p.open}}</span></span></div>
+</li>
+</sc-for>
+</ul>
+</section>
+</sc-if>
+<sc-if value="{{isOrg}}" hint-placeholder-val="{{false}}">
+<section style="display:flex;flex-direction:column;gap:16px">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:760px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">Org velocity</h2><p style="font-size:14px;line-height:20px;color:#4a5261">Totals only. No designer names appear in this view.</p></div>
+<ul style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(296px,100%),1fr));gap:16px">
+<sc-for list="{{tiles}}" as="t" hint-placeholder-count="4">
+<li style="display:flex;flex-direction:column;gap:4px;height:132px;padding:20px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff"><span style="font-size:12px;line-height:16px;font-weight:600;color:#5f6876">{{t.label}}</span><span style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:28px;line-height:36px;font-weight:600">{{t.value}}</span><span class="c2" style="font-size:13px;line-height:20px;color:#4a5261">{{t.detail}}</span></li>
+</sc-for>
+</ul>
+<div style="display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff"><h3 style="font-size:16px;line-height:24px;font-weight:600">Approvals waiting</h3><ul style="display:flex;flex-direction:column">
+<sc-for list="{{waiting}}" as="w" hint-placeholder-count="4">
+<li style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>{{w.what}}</span><span style="display:inline-flex;align-items:center;gap:8px;font-weight:500;color:#a8470b"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" style="flex:none"><path d="M6 0.5 11.5 6 6 11.5 0.5 6Z" fill="#a8470b"></path></svg>{{w.who}}</span></li>
+</sc-for>
+</ul></div>
+</section>
+</sc-if>
+<section style="display:flex;flex-direction:column;gap:8px;padding:24px;border:1px solid #dfe2e8;border-radius:12px;background:#ffffff">
+<div style="display:flex;flex-direction:column;gap:4px;max-width:760px"><h2 style="font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-size:20px;line-height:28px;font-weight:600">How points are earned</h2><p style="font-size:14px;line-height:20px;color:#4a5261">Sample weights. Set your own: [weights]. Nothing is scored for volume: screens made, files touched or hours.</p></div>
+<ul style="display:flex;flex-direction:column;margin-top:8px"><li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>Decision approved with a reason logged</span><span style="flex:none;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:600">2</span></li><li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>Component approved by the design system</span><span style="flex:none;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:600">5</span></li><li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>Build QA matched on the first pass</span><span style="flex:none;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:600">3</span></li><li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>Principle adopted</span><span style="flex:none;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:600">3</span></li><li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>Insight applied to a comp</span><span style="flex:none;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:600">2</span></li><li style="display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:44px;padding:10px 0;border-top:1px solid #dfe2e8;font-size:14px;line-height:20px"><span>KPI reached its target, shared by the team</span><span style="flex:none;font-family:'Space Grotesk',Inter,system-ui,sans-serif;font-weight:600">8</span></li></ul>
+</section>
+</main>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1463}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { view: 'designer' };
+  }
+  renderVals() {
+    // Same sample records as the Decisions, Components and Principles pages.
+    const DEC = [['D-01', 'Designer 3', true], ['D-02', 'Designer 1', true], ['D-03', 'Designer 2', true], ['D-04', 'Designer 1', false], ['D-05', 'Designer 3', true], ['D-06', 'Designer 1', false]];
+    // [component, owner, stops completed of 5, differences flagged in build QA]
+    const COMP = [['Hold button', 'Designer 3', 3, 0], ['Limit check row', 'Designer 1', 4, 2], ['Quick question card', 'Designer 2', 5, 0], ['Agent step list', 'Designer 2', 2, 0], ['Hunt status card', 'Designer 1', 1, 0], ['Sold price range', 'Designer 3', 0, 0]];
+    const PRIN = [['P-01', 'Designer 3', false], ['P-02', 'Designer 1', true], ['P-03', 'Designer 2', false]];
+    const W = { dec: 2, comp: 5, qa: 3, prin: 3 };
+    const OPEN = {
+      'Designer 1': 'D-04 waits on Legal reviewer. D-06 needs a reason. Hunt status card waits on Design system owner.',
+      'Designer 2': 'Agent step list is approved. Pull request not opened yet.',
+      'Designer 3': 'Hold button waits on Engineer. Sold price range is still a draft.',
+    };
+    const pts = (n, w) => n * w + (n * w === 1 ? ' point' : ' points');
+    const people = [['Designer 1', 'Junior'], ['Designer 2', 'Junior'], ['Designer 3', 'Senior']].map((p) => {
+      const dec = DEC.filter((d) => d[1] === p[0] && d[2]);
+      const comp = COMP.filter((c) => c[1] === p[0] && c[2] >= 2);
+      const qa = COMP.filter((c) => c[1] === p[0] && c[2] === 5 && c[3] === 0);
+      const prin = PRIN.filter((x) => x[1] === p[0] && x[2]);
+      const total = dec.length * W.dec + comp.length * W.comp + qa.length * W.qa + prin.length * W.prin;
+      return {
+        name: p[0], level: p[1], total: total,
+        stats: [
+          { count: dec.length, label: 'Decisions approved', pts: pts(dec.length, W.dec) },
+          { count: comp.length, label: 'Components approved', pts: pts(comp.length, W.comp) },
+          { count: qa.length, label: 'Build QA first pass', pts: pts(qa.length, W.qa) },
+          { count: prin.length, label: 'Principles adopted', pts: pts(prin.length, W.prin) },
+        ],
+        evidence: dec.map((d) => d[0]).concat(comp.map((c) => c[0]), prin.map((x) => x[0])).join(', '),
+        open: OPEN[p[0]],
+      };
+    });
+    const view = this.state.view;
+    const mk = (key, label) => ({
+      label: label, on: view === key, pick: () => this.setState({ view: key }),
+      line: view === key ? '#12151c' : '#7d8594', bg: view === key ? '#12151c' : '#ffffff', fg: view === key ? '#ffffff' : '#12151c',
+    });
+    const decOk = DEC.filter((d) => d[2]).length;
+    const compOk = COMP.filter((c) => c[2] >= 2).length;
+    const live = COMP.filter((c) => c[2] === 5).length;
+    return {
+      isDesigner: view === 'designer', isOrg: view === 'org',
+      views: [mk('designer', 'Designer view'), mk('org', 'Org view')],
+      people: people,
+      tiles: [
+        { label: 'Decisions', value: decOk + ' of ' + DEC.length + ' approved', detail: (DEC.length - decOk) + ' waiting' },
+        { label: 'Components', value: compOk + ' of ' + COMP.length + ' approved', detail: live + ' live in code' },
+        { label: 'Principles', value: '4 of 6 adopted', detail: '2 proposed for the org' },
+        { label: 'Time in each step', value: '[Connect tracker]', detail: 'Needs timestamps from the pipeline.' },
+      ],
+      waiting: [
+        { what: 'D-04: return policy placement', who: 'Legal reviewer' },
+        { what: 'D-06: 2 build differences on the limit check row', who: 'Designer' },
+        { what: 'Hunt status card: design system request', who: 'Design system owner' },
+        { what: 'Hold button: pull request', who: 'Engineer' },
+      ],
+    };
+  }
+}
+</script>
+</body>
+</html>
